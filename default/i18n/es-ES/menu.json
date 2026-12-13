@@ -721,6 +721,9 @@
   "setup.security.secure-boot": {
     "label": "Arranque seguro"
   },
+  "setup.security.tpm": {
+    "label": "TPM"
+  },
   "setup.git": {
     "label": "Git"
   },
