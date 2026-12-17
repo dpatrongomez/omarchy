@@ -63,7 +63,7 @@ Omarchy incluye un montón de alias ergonómicos y funciones útiles, pero es mu
 
 ### Establecer variables de entorno para el escritorio
 
-Las variables que todo el escritorio debería ver, no solo tu terminal, pertenecen a los archivos bajo `~/.config/uwsm/env.d/` (UWSM es el gestor de sesión que inicia el escritorio). Estos archivos se ejecutan antes de que inicie tu escritorio, así que un error de shell en uno puede regresarte a la pantalla de inicio de sesión. Mantén abierta una terminal que funcione mientras los editas. Para deshabilitar una anulación, muévela fuera de `env.d`. Consulta [recuperación de inicio de sesión](50-troubleshooting.md#my-password-is-accepted-but-i-return-to-the-login-screen) si un cambio impide iniciar sesión.
+Las variables que todo el escritorio debe ver, incluidas las aplicaciones gráficas, van en archivos bajo `~/.config/uwsm/env.d/`. El asistente de sesión de Omarchy lee estos archivos de Bash antes de iniciar Hyprland. Mantén abierta una terminal que funcione mientras los editas. Para desactivar una anulación, muévela fuera de `env.d`. Consulta [recuperación de inicio de sesión](50-troubleshooting.md#my-password-is-accepted-but-i-return-to-the-login-screen) si un cambio impide iniciar sesión.
 
 ### Añadir tus propias entradas al menú
 
