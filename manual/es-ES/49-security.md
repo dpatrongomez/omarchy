@@ -107,7 +107,7 @@ Secure Boot hace que tu ordenador compruebe que el cargador de arranque (el prog
 
 Funciona en la mayoría de las PC con Intel y AMD, y en máquinas ARM64 con UEFI con TPM 2.0, ARM SMMU y el kernel ARM64 firmado (`linux-omarchy-efi-signed`, como los portátiles Snapdragon compatibles). No está disponible en Mac, la Raspberry Pi, la Steam Deck, la HP ZBook Ultra G3a 16, ni en máquinas ARM sin TPM 2.0 o sin gestión de llaves de Secure Boot UEFI. La ZBook necesita una solución alternativa para la suspensión que entra en conflicto con Secure Boot.
 
-La forma más fácil de configurarlo es _Configurar > Seguridad > Arranque seguro_ en el menú de Omarchy (`Super + Space`), que te guía por todo lo siguiente y se reabre después de cada reinicio. Si ese elemento del menú no está ahí, Secure Boot no está disponible en esta instalación. Los pasos siguientes son lo mismo hecho a mano.
+La forma más fácil de configurarlo es _Configurar > Seguridad > Arranque seguro_ en el menú de Omarchy (`Super + Space`), que te guía durante la configuración y se reabre después de cada reinicio. Si ese elemento del menú no está ahí, Secure Boot no está disponible en esta instalación. Los pasos siguientes son lo mismo hecho a mano. En placas MSI, revisa también la opción de preajuste de firmware del paso 4 de [Activar Secure Boot](#turn-on-secure-boot).
 
 Varios pasos ocurren en tu configuración UEFI, la pantalla de configuración del firmware que antes se llamaba BIOS. `systemctl reboot --firmware-setup` reinicia directo ahí.
 
@@ -149,6 +149,8 @@ Luego revisa cada uno de estos puntos:
 
 4. La mayoría de los ordenadores activan Secure Boot por sí solas después de esto. Si la tuya no, actívalo en tu configuración UEFI. En tarjetas madre ASUS, también establece **OS Type** en **Windows UEFI Mode**.
 
+   En tarjetas madre MSI, si tu configuración UEFI tiene una opción **Secure Boot Preset**, asegúrate de que esté en **Maximum Security**, aunque Secure Boot se haya activado solo. Hazlo antes de reanudar BitLocker si lo suspendiste. El preajuste **Hardware/OS Compatibility** puede permitir componentes de arranque que fallan las comprobaciones de firma.
+
 5. Comprueba que funciona. Cada línea debe decir `PASS`:
 
    ```bash
@@ -163,7 +165,7 @@ Elige la opción que borra **todas** las llaves. No elijas **Restore Factory Key
 
 | Marca | Dónde encontrarlo |
 |---|---|
-| **Dell / Alienware** | _Boot Configuration > Secure Boot > Expert Key Management_: activa **Custom Mode**, luego **Delete All Keys**. Deja Custom Mode activado. Si después la pantalla se queda en negro al iniciar en un ordenador de escritorio con una tarjeta gráfica, conecta el monitor a la tarjeta madre en su lugar. |
+| **Dell / Alienware** | _Boot Configuration > Secure Boot > Expert Key Management_: activa **Custom Mode**, luego **Delete All Keys**. Deja Custom Mode activado. En modelos con un menú _Security_ de InsydeH2O (como el XPS 13 DX13260), establece **Secure Boot** en **Enabled**, **Select Secure Mode** en **Audit Mode**, y luego en _Expert Key Management_ activa **Custom Mode** y establece **Delete all Keys** en **YES**; acepta cualquier código de confirmación que aparezca al reiniciar. Consulta [Solución de problemas](#troubleshooting). Si después la pantalla se queda en negro al iniciar en un ordenador de escritorio con una tarjeta gráfica, conecta el monitor a la tarjeta madre en su lugar. |
 | **Lenovo / ThinkPad** | _Security > Secure Boot_: **Clear All Secure Boot Keys**. En algunos modelos, **Reset to Setup Mode** no las borra todas. |
 | **ASUS** | _Boot > Secure Boot_: establece **Secure Boot Mode** en **Custom**, luego _Key Management > Clear Secure Boot Keys_. |
 | **MSI** | _Settings > Security > Secure Boot_: establece **Secure Boot Mode** en **Custom**, desactiva **Provision Factory Default Keys**, luego _Key Management > Delete All Secure Boot Variables_. |
@@ -209,6 +211,7 @@ manage-bde -protectors -enable C:
 | IOMMU no está disponible | Activa **Intel VT-d** o **AMD-Vi** en tu configuración UEFI. |
 | `iommu.passthrough=0 missing or overridden` | Ejecuta `sudo omarchy boot rebuild` y reinicia. |
 | Un error de llave `immutable` durante la inscripción | Tu firmware puede haber borrado solo una llave. Si estás configurando con llaves nuevas, usa la opción que borra **todas** las llaves de Secure Boot. |
+| Setup sigue pidiéndote borrar las llaves, o la UEFI solo ofrece **Audit Mode** | En firmware Dell afectado, borra todas las llaves de Secure Boot y selecciona **Audit Mode** en la UEFI. En el firmware InsydeH2O del XPS 13 DX13260 (pestaña _Security_), establece **Secure Boot** en **Enabled**, **Select Secure Mode** en **Audit Mode**, luego en _Expert Key Management_ establece **Custom Mode** en **Enabled** y **Delete all Keys** en **YES**, y acepta el código de confirmación que aparezca al reiniciar. La aplicación de Secure Boot sigue desactivada mientras el firmware esté en Audit Mode. Arranca Omarchy y abre _Configurar > Seguridad > Arranque seguro_. Elige **Re-enroll Secure Boot keys** si se ofrece, luego confirma **Enable Secure Boot now?** y sigue las instrucciones de reinicio del asistente. |
 | `SecureBoot=0` después de reiniciar | Activa **Secure Boot** en tu configuración UEFI. En tarjetas madre ASUS, también establece **OS Type** en **Windows UEFI Mode**. |
 | Un error `extra signature` | Otra herramienta, como `sbctl sign`, volvió a firmar los archivos de arranque de Omarchy. Ejecuta `sudo omarchy boot secure status` y usa `sudo sbctl remove-file <path>` para cada ruta listada en la línea `sbctl tracking`. Si el error nombra el kernel, reinstálalo con `sudo pacman -S linux-omarchy`. Si nombra el cargador, ejecuta `sudo pacman -S systemd-boot-omarchy-signed`. Luego ejecuta `sudo omarchy boot rebuild`. No uses `sbctl sign` en los archivos de Omarchy. |
 | El restablecimiento de fábrica o la restauración de una instantánea se niega a ejecutarse | [Desactiva Secure Boot](#turn-off-secure-boot) primero. |

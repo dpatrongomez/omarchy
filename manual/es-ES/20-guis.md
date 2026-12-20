@@ -128,12 +128,6 @@ Detén la toma y se abrirá de inmediato en un editor integrado. Haz doble clic 
 
 Inicias Monologue mediante el menú de Omarchy (`Super + Space`).
 
-### Pinta
-
-[Pinta](https://www.pinta-project.com/) es una herramienta básica de edición de imágenes que es excelente para recortar, cambiar el tamaño y hacer otras manipulaciones básicas. Simplemente no esperes una alternativa a Photoshop. ¡Pero igual tiene Magic Wand y capas!
-
-Inicias Pinta mediante el menú de Omarchy (`Super + Space`).
-
 ### Fantasi
 
 [Fantasi](https://github.com/omacom/fantasi) crea imágenes, clips de vídeo y canciones en tu propia máquina con los [modelos locales](32-ai.md#local-models) de Omarchy. Describe una imagen y mírala aparecer, luego cámbiala diciendo qué debería cambiar.
