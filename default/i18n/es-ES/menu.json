@@ -1491,8 +1491,7 @@
     "title": "Reiniciar"
   },
   "update.hardware": {
-    "label": "Hardware",
-    "title": "Reiniciar"
+    "label": "Hardware"
   },
   "update.firmware": {
     "label": "Firmware"
@@ -1550,5 +1549,21 @@
   },
   "update.hardware.trackpad": {
     "label": "Trackpad"
+  },
+  "install.phone": {
+    "label": "Teléfono"
+  },
+  "remove.phone": {
+    "label": "Teléfono"
+  },
+  "setup.default.voice-brain": {
+    "label": "Cerebro de Omavoice"
+  },
+  "setup.default.voice.install": {
+    "label": "Instalar Omavoice"
+  },
+  "update.hardware.ram-tuning": {
+    "description": "Reajusta zram, la recuperación de memoria y la memoria de GPU para la RAM instalada",
+    "label": "Ajuste de RAM"
   }
 }

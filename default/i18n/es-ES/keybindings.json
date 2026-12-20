@@ -1,7 +1,6 @@
 {
   "Activity": "Actividad",
   "Agent": "Agente",
-  "Agent dialogue": "Diálogo del agente",
   "Agents": "Agentes",
   "Amap": "Amap",
   "Apps": "Aplicaciones",
@@ -199,5 +198,7 @@
   "X Post": "Publicación en X",
   "YouTube": "YouTube",
   "Zoom in": "Acercar",
-  "Zoom in (JIS + key)": "Acercar (tecla + JIS)"
+  "Zoom in (JIS + key)": "Acercar (tecla + JIS)",
+  "Omavoice": "Omavoice",
+  "Toggle agent workspace": "Mostrar u ocultar el espacio de agentes"
 }
