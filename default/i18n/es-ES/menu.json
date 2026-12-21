@@ -695,7 +695,7 @@
   },
   "setup.security.ssh.sshd": {
     "label": "Permitir accesos SSH",
-    "description": "Permite que otras ordenadores accedan a esta por SSH con una clave autorizada"
+    "description": "Permite que otros ordenadores accedan a esta por SSH con una clave autorizada"
   },
   "setup.security.ssh.stop-logins": {
     "label": "Detener accesos SSH",
@@ -720,6 +720,9 @@
   },
   "setup.security.secure-boot": {
     "label": "Arranque seguro"
+  },
+  "setup.security.tpm": {
+    "label": "TPM"
   },
   "setup.git": {
     "label": "Git"
@@ -1488,8 +1491,7 @@
     "title": "Reiniciar"
   },
   "update.hardware": {
-    "label": "Hardware",
-    "title": "Reiniciar"
+    "label": "Hardware"
   },
   "update.firmware": {
     "label": "Firmware"
@@ -1547,5 +1549,21 @@
   },
   "update.hardware.trackpad": {
     "label": "Trackpad"
+  },
+  "install.phone": {
+    "label": "Teléfono"
+  },
+  "remove.phone": {
+    "label": "Teléfono"
+  },
+  "setup.default.voice-brain": {
+    "label": "Cerebro de Omavoice"
+  },
+  "setup.default.voice.install": {
+    "label": "Instalar Omavoice"
+  },
+  "update.hardware.ram-tuning": {
+    "description": "Reajusta zram, la recuperación de memoria y la memoria de GPU para la RAM instalada",
+    "label": "Ajuste de RAM"
   }
 }

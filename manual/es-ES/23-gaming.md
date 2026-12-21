@@ -19,7 +19,7 @@ Todos los instaladores de juegos están en _Instalar > Juegos_ en el menú de Om
 | [Gaming Tools](#gaming-tools) | MangoHud, Gamescope y GameMode | Todos |
 | [Xbox Controllers](#xbox-controllers) | Una solución para controles inalámbricos que no se emparejan | Todos |
 
-Mientras un juego tiene el foco, el cursor del mouse se quita del camino: se oculta después de un par de segundos sin moverse y vuelve cuando mueves el ratón. Muy útil cuando juegas con un control.
+Mientras un juego tiene el foco, el cursor del ratón se quita del camino: se oculta después de un par de segundos sin moverse y vuelve cuando mueves el ratón. Muy útil cuando juegas con un control.
 
 ## Steam
 
@@ -70,7 +70,7 @@ RetroArch viene totalmente preconfigurado con el hermoso shader CRT Royale para 
 Para empezar:
 
 1. Deja tus archivos BIOS en `~/Games/bios` y tus ROMs en `~/Games/roms`.
-2. Inicia RetroArch presionando `Super + Space` y escribiendo `retro`.
+2. Inicia RetroArch pulsando `Super + Space` y escribiendo `retro`.
 3. Escanea el directorio `~/Games/roms` y ya estás listo para jugar.
 
 También puedes darle a un juego favorito su propia entrada en el menú de Omarchy con _Instalar > Juegos > Lanzador de juegos RetroArch_, que te permite elegir un núcleo y un ROM, y entrar directo al juego desde `Super + Space`.

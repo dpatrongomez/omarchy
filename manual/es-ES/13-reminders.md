@@ -1,6 +1,6 @@
 # Recordatorios
 
-Un recordatorio es un temporizador con cuenta regresiva y un mensaje: configuras uno para una cantidad de minutos y recibes una notificación cuando se acaba el tiempo.
+Un recordatorio es un temporizador con cuenta atrás y un mensaje: configuras uno para una cantidad de minutos y recibes una notificación cuando se acaba el tiempo.
 
 | Atajo de teclado | Función |
 | --- | --- |

@@ -46,7 +46,7 @@ Nombra el repo `omarchy-[themename]-theme`, y el tema se mostrará correctamente
 
 Así que `omarchy-tokyo-night-theme`, `omarchy-flexoki_light-theme` y `omarchy-c++-theme` se instalan sin problema.
 
-Puedes hacer que tu tema se agregue a [la página de temas extra](https://omarchy.org/themes/) enviando un pull request a [el repo omarchy-site](https://github.com/omacom-io/omarchy-site).
+Puedes hacer que tu tema se añada a [la página de temas extra](https://omarchy.org/themes/) enviando un pull request a [el repo omarchy-site](https://github.com/omacom-io/omarchy-site).
 
 ### Qué puede contener un tema instalado
 

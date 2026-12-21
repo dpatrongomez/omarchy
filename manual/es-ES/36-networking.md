@@ -113,6 +113,16 @@ El equivalente en la terminal es `omarchy tailscale send <machine> [file...]`. L
 
 Al instalarla también se añade una aplicación web para la consola de administración de Tailscale.
 
+### Alcanzar otra tailnet
+
+Tailscale solo está en una tailnet a la vez, así que llegar a los equipos de trabajo desde tu tailnet de casa obliga a cambiar de una a otra. Un puente te evita ese cambio. Elige la otra conexión en el panel de Tailscale y pulsa `b` (o su botón de puente), inicia sesión en el navegador, y sus equipos responderán por ssh en `<machine>.<tailnet>.local` mientras Tailscale se queda donde está:
+
+```
+ssh server.example.com.local
+```
+
+Eso cubre todo lo que pasa por ssh, como git, rsync, scp y las terminales remotas. Los remotos de Git como `https://server.example.com/app.git` también funcionan, en el puerto estándar. Sus webs se abren en Chromium, Chrome y Brave por su nombre, como `https://server.example.com` o el nombre `ts.net` de la máquina, una vez que el navegador se reinicia tras el puente, lo que Omarchy te ofrece hacer. Mientras el puente está caído, esas webs se conectan directamente, así que siguen abriéndose cuando Tailscale está en esa tailnet. El puente aparece en la otra tailnet como un equipo propio, con el nombre de este equipo y `-bridge` al final, y vuelve a arrancar en cada inicio de sesión hasta que pulses `b` una vez más. Eso lo desconecta, y deja el equipo en la lista de máquinas de la otra tailnet como desconectado hasta que alguien lo elimine en la consola de administración. Sus equipos también aparecen en Máquinas dentro del panel, con el nombre con el que ssh los alcanza, y Taildrop funciona con tus propios dispositivos allí en ambos sentidos: envíales archivos desde el panel, y lo que ellos envíen al puente llega a `~/Downloads` como cualquier otro. El equivalente en terminal es `omarchy tailscale bridge add|remove|list`.
+
 ## Otras VPN
 
 Tailscale y NordVPN tienen instaladores en _Instalar > Servicio_ (consulta [aplicaciones y servicios comerciales](22-commercial-apps-services.md)). Para una VPN que tu empleador o proveedor te entregue como archivo de configuración, usas NetworkManager directamente desde la terminal. El panel de red no lista las conexiones VPN, así que activarlas y desactivarlas también ocurre ahí.

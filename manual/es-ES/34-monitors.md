@@ -1,6 +1,6 @@
 # Monitores
 
-Casi todo lo relacionado con tus pantallas se configura en un solo lugar: el panel de pantalla en la barra superior, que abres haciendo clic en el icono de pantalla o presionando `Super + Ctrl + D`. Ahí se configura la escala, el brillo, la resolución, la tasa de refresco, la rotación y la posición de cada monitor, además del tamaño del texto para todo el escritorio. Este capítulo cubre el panel, los atajos de teclado que lo acompañan y el archivo de configuración para las pocas cosas a las que el panel no llega.
+Casi todo lo relacionado con tus pantallas se configura en un solo lugar: el panel de pantalla en la barra superior, que abres haciendo clic en el icono de pantalla o pulsando `Super + Ctrl + D`. Ahí se configura la escala, el brillo, la resolución, la tasa de refresco, la rotación y la posición de cada monitor, además del tamaño del texto para todo el escritorio. Este capítulo cubre el panel, los atajos de teclado que lo acompañan y el archivo de configuración para las pocas cosas a las que el panel no llega.
 
 ![El panel de pantalla con un control deslizante de tamaño de texto, botones de escala de 1x a 4x y una disposición de dos monitores](images/monitors-display-panel.webp)
 
@@ -35,7 +35,7 @@ Acepta un tamaño en píxeles entre 9 y 20, y mueve juntos el shell de Omarchy, 
 
 ### Controlar el brillo
 
-El brillo del monitor se controla con las teclas de función dedicadas para subir y bajar el brillo. Mantén pulsado `Shift` mientras las presionas para ir al brillo máximo o mínimo. Las teclas controlan la pantalla en la que estás enfocado, así que los monitores externos que hablan DDC/CI (el estándar para controlar un monitor por su cable) se ajustan de la misma forma que la pantalla del portátil.
+El brillo del monitor se controla con las teclas de función dedicadas para subir y bajar el brillo. Mantén pulsado `Shift` mientras las pulsas para ir al brillo máximo o mínimo. Las teclas controlan la pantalla en la que estás enfocado, así que los monitores externos que hablan DDC/CI (el estándar para controlar un monitor por su cable) se ajustan de la misma forma que la pantalla del portátil.
 
 ### Extender y duplicar la pantalla del portátil
 
