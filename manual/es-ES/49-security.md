@@ -43,9 +43,9 @@ Un ordenador sin un TPM, como una Mac con Apple Silicon, no recibe una llave de 
 
 Para usar la clave entre tus ordenadores, inicia sesión con `gh auth login` para mostrar Publish y Revoke en el menú SSH.
 
-1. Elige _Configurar > Seguridad > SSH > Publicar clave SSH en GitHub_ en cada ordenador, o ejecuta `omarchy security ssh publish`. Crea la clave si aún no hay una, la copia y abre la página de GitHub para agregarla. Ponle como título el nombre del ordenador, para que puedas distinguirlas. Eso también es lo que te permite hacer `git push` por SSH.
+1. Elige _Configurar > Seguridad > SSH > Publicar clave SSH en GitHub_ en cada ordenador, o ejecuta `omarchy security ssh publish`. Crea la clave si aún no hay una, la copia y abre la página de GitHub para añadirla. Ponle como título el nombre del ordenador, para que puedas distinguirlas. Eso también es lo que te permite hacer `git push` por SSH.
 2. En un ordenador en la que quieras iniciar sesión, elige _Configurar > Seguridad > SSH > Permitir accesos SSH_ y elige tomar tus llaves de GitHub.
-3. Cuando agregues o retires un ordenador, elige _Configurar > Seguridad > SSH > Sincronizar claves SSH de GitHub_ (o ejecuta `omarchy security ssh sync`) en aquellas en las que inicias sesión. Añade las llaves publicadas desde entonces y elimina las que borraste de GitHub. Las llaves que agregaste a mano se quedan como están. Cada cuenta está fijada a su ID de cuenta de GitHub, así que si alguien más llega a tomar tu nombre de usuario, la sincronización se niega en lugar de dejar entrar sus llaves. Después de cambiar el nombre de tu propia cuenta, sincroniza el nuevo nombre.
+3. Cuando añadas o retires un ordenador, elige _Configurar > Seguridad > SSH > Sincronizar claves SSH de GitHub_ (o ejecuta `omarchy security ssh sync`) en aquellas en las que inicias sesión. Añade las llaves publicadas desde entonces y elimina las que borraste de GitHub. Las llaves que añadiste a mano se quedan como están. Cada cuenta está fijada a su ID de cuenta de GitHub, así que si alguien más llega a tomar tu nombre de usuario, la sincronización se niega en lugar de dejar entrar sus llaves. Después de cambiar el nombre de tu propia cuenta, sincroniza el nuevo nombre.
 
 Para retirar un ordenador, o bloquear una que perdiste, elige _Configurar > Seguridad > SSH > Revocar clave SSH en GitHub_ (o ejecuta `omarchy security ssh revoke`). Abre la página de GitHub con tus llaves y muestra la huella digital de este ordenador, para que puedas borrar la correcta, y luego sincroniza como en el paso 3. Si borras la última llave en tu cuenta de GitHub, la sincronización se niega en lugar de dejarte fuera, así que elimina su línea `github:` de `~/.ssh/authorized_keys` a mano.
 
@@ -55,7 +55,7 @@ GitHub elimina las llaves que no se han usado con él durante un año. Un ordena
 
 ## Agente SSH
 
-En un ordenador con un TPM, Omarchy ejecuta un agente SSH de fábrica: el agente TPM, que guarda la clave de este ordenador. Las demás llaves que agregas con `ssh-add` van al agente propio de OpenSSH detrás de él, así que un solo agente atiende a ambos, y escribes la frase de contraseña de una llave una vez por inicio de sesión.
+En un ordenador con un TPM, Omarchy ejecuta un agente SSH de fábrica: el agente TPM, que guarda la clave de este ordenador. Las demás llaves que añades con `ssh-add` van al agente propio de OpenSSH detrás de él, así que un solo agente atiende a ambos, y escribes la frase de contraseña de una llave una vez por inicio de sesión.
 
 Si antes configuraste el agente gcr anterior, Omarchy lo dejó como estaba. Elige _Configurar > Seguridad > SSH > Cambiar SSH a TPM_ para cambiarte, y luego cierra sesión y vuelve a iniciarla. Crea la clave de este ordenador, y si `~/.ssh/config` envía ssh a gcr, apunta esa línea al agente TPM y conserva el archivo anterior como `~/.ssh/config.bak`. Ejecuta `ssh-add path/to/private-key` después de cada inicio de sesión para desbloquear una llave que gcr solía desbloquear desde tu llavero.
 
@@ -87,7 +87,7 @@ La infraestructura de distribución de Omarchy (las ISO, los paquetes de Omarchy
 
 Si vas a entregar tu máquina a alguien más, no tienes que reinstalarla. Ejecuta _Quitar > Restablecer de fábrica_ en el menú de Omarchy, escribe `reset` para confirmar, introduce tu contraseña de cifrado de unidad si te la pide, y reinicia.
 
-Eso borra cada cuenta de usuario y todo en `/home`, desecha todos los paquetes y cambios del sistema que hiciste desde la instalación, y borra la identidad de la máquina: conexiones de red, llaves de host y todo. Lo que vuelve a arrancar es el asistente de configuración del primer arranque, listo para que su nuevo dueño ingrese su propio nombre y una contraseña, que también desbloquea la unidad si está cifrada.
+Eso borra cada cuenta de usuario y todo en `/home`, desecha todos los paquetes y cambios del sistema que hiciste desde la instalación, y borra la identidad de la máquina: conexiones de red, llaves de host y todo. Lo que vuelve a arrancar es el asistente de configuración del primer arranque, listo para que su nuevo dueño introduzca su propio nombre y una contraseña, que también desbloquea la unidad si está cifrada.
 
 Tres cosas que debes saber primero:
 

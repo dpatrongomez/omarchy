@@ -134,7 +134,7 @@ Antes de reiniciar, intenta reiniciar solo la pieza problemática. _Actualizar >
 
 ### Mis altavoces externas no suenan
 
-Probablemente porque no están configuradas como la salida principal. Haz clic en el icono de bocina en el lado derecho de la barra superior, y se abre el panel de volumen donde puedes elegir el dispositivo de salida (y también mezclar los volúmenes por aplicación).
+Probablemente porque no están configuradas como la salida principal. Haz clic en el icono de altavoz en el lado derecho de la barra superior, y se abre el panel de volumen donde puedes elegir el dispositivo de salida (y también mezclar los volúmenes por aplicación).
 
 ### Las altavoces de mi portátil suenan mal
 

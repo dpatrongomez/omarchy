@@ -24,7 +24,7 @@ Al hacer doble clic se siguen los valores predeterminados sensatos: las imágene
 
 #### Otras ordenadores, recursos compartidos de red y teléfonos
 
-Las máquinas de tu red de [Tailscale](36-networking.md#tailscale) aparecen por sí solas en la barra lateral de Files, y se abren por SFTP. Esa es la forma más fácil de llegar a tus propias ordenadores.
+Las máquinas de tu red de [Tailscale](36-networking.md#tailscale) aparecen por sí solas en la barra lateral de Files, y se abren por SFTP. Esa es la forma más fácil de llegar a tus propios ordenadores.
 
 Un recurso compartido de Windows o un NAS requiere primero un comando en una terminal. Omarchy incluye lo necesario para montarlos, pero Files no tiene un botón para eso:
 
@@ -32,7 +32,7 @@ Un recurso compartido de Windows o un NAS requiere primero un comando en una ter
 gio mount smb://nas.local/photos
 ```
 
-Pide un nombre de usuario y una contraseña si el recurso compartido los requiere. El recurso compartido aparece entonces como una carpeta en `/run/user/$UID/gvfs/`, que puedes abrir en Files presionando `Ctrl + L` y escribiendo esa ruta, y fijar con `Ctrl + P` para que la próxima vez esté a un clic. NFS funciona de la misma manera con `nfs://server/path`. `gio mount -u smb://nas.local/photos` lo desconecta.
+Pide un nombre de usuario y una contraseña si el recurso compartido los requiere. El recurso compartido aparece entonces como una carpeta en `/run/user/$UID/gvfs/`, que puedes abrir en Files pulsando `Ctrl + L` y escribiendo esa ruta, y fijar con `Ctrl + P` para que la próxima vez esté a un clic. NFS funciona de la misma manera con `nfs://server/path`. `gio mount -u smb://nas.local/photos` lo desconecta.
 
 Un teléfono Android funciona de la misma manera por cable USB. Pon el teléfono en _File transfer_ cuando pregunte para qué es el cable, luego ejecuta `gio mount -li` para ver su dirección (empieza con `mtp://`), móntala con `gio mount`, y su almacenamiento aparecerá en la misma carpeta.
 
@@ -167,7 +167,7 @@ El firewall de Omarchy está cerrado de forma predeterminada, excepto por el pue
 
 [Signal](https://signal.org/) es el pionero de la mensajería cifrada de extremo a extremo, y una excelente opción de comunicación para cualquiera que prefiera no pasar por uno de los grandes conglomerados tecnológicos.
 
-Inicias Signal con `Super + Shift + G`. No forma parte de la instalación base, así que la primera vez que presiones eso, Omarchy te ofrecerá instalarlo (también está en _Instalar > Servicio_ en el menú de Omarchy).
+Inicias Signal con `Super + Shift + G`. No forma parte de la instalación base, así que la primera vez que pulses eso, Omarchy te ofrecerá instalarlo (también está en _Instalar > Servicio_ en el menú de Omarchy).
 
 ## Utilidades y juegos
 

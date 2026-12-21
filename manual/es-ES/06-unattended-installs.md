@@ -1,6 +1,6 @@
 # Instalaciones desatendidas
 
-Este capítulo es para quienes instalan Omarchy en muchas máquinas o máquinas virtuales (VMs) y no quieren responder las preguntas del instalador cada vez. Si vas a instalar tu propia ordenador, puedes saltártelo.
+Este capítulo es para quienes instalan Omarchy en muchas máquinas o máquinas virtuales (VMs) y no quieren responder las preguntas del instalador cada vez. Si vas a instalar tu propio ordenador, puedes saltártelo.
 
 La ISO de Omarchy puede instalarse sola sin nadie frente al teclado. Tú le das sus respuestas como unos cuantos archivos en una segunda unidad pequeña. Si el instalador encuentra una segunda unidad con la etiqueta `cidata` que contenga esos archivos, los copia, se salta por completo el asistente de configuración y reinicia por su cuenta en el sistema ya terminado. No hay una compilación especial de la ISO ni una entrada extra en el menú de arranque: sin esa unidad conectada, nada cambia y obtienes el asistente normal.
 

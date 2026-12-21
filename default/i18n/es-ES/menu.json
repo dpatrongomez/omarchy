@@ -695,7 +695,7 @@
   },
   "setup.security.ssh.sshd": {
     "label": "Permitir accesos SSH",
-    "description": "Permite que otras ordenadores accedan a esta por SSH con una clave autorizada"
+    "description": "Permite que otros ordenadores accedan a esta por SSH con una clave autorizada"
   },
   "setup.security.ssh.stop-logins": {
     "label": "Detener accesos SSH",

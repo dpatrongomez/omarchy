@@ -2,7 +2,7 @@
 
 En un Mac con Apple Silicon, en cambio, instalas desde macOS, sin ISO ni unidad USB. Consulta [Omarchy para Apple Silicon](05-mac-support.md#omarchy-for-apple-silicon).
 
-En otras máquinas compatibles, Omarchy se instala desde una memoria USB en menos de un minuto en las máquinas modernas más rápidas y en no más de 5 minutos incluso en un ordenador más vieja. La instalación siempre está cifrada por completo, y una instalación en todo el disco borra la unidad seleccionada, así que asegúrate de hacer una copia de seguridad antes de usar una existente.
+En otras máquinas compatibles, Omarchy se instala desde una memoria USB en menos de un minuto en las máquinas modernas más rápidas y en no más de 5 minutos incluso en un ordenador más viejo. La instalación siempre está cifrada por completo, y una instalación en todo el disco borra la unidad seleccionada, así que asegúrate de hacer una copia de seguridad antes de usar una existente.
 
 1. [Descarga la ISO de Omarchy](https://omarchy.org/) para tu máquina (consulta [qué ISO](#which-iso) más abajo).
 2. Ponla en una memoria USB. Usa [Rufus](https://rufus.ie/) en Windows, [balenaEtcher](https://etcher.balena.io/) en Mac, o [caligula](https://github.com/ifd3f/caligula) en Linux.
@@ -39,7 +39,7 @@ El instalador ofrece dos tipos de instalación:
 
 ### ¡Usa un teclado con cable o de 2,4 GHz!
 
-El cifrado de todo el disco no te permitirá ingresar la contraseña desde un teclado Bluetooth al arrancar, igual que no puedes usar un teclado Bluetooth para entrar al BIOS en una PC. Necesitarás un teclado que use un dongle de 2.4ghz o un cable (¡que además es mucho mejor para la latencia!). ¡Personalmente me encanta el [Lofree Flow84](https://www.lofree.co/products/lofree-flow-the-smoothest-mechanical-keyboard)!
+El cifrado de todo el disco no te permitirá introducir la contraseña desde un teclado Bluetooth al arrancar, igual que no puedes usar un teclado Bluetooth para entrar al BIOS en una PC. Necesitarás un teclado que use un dongle de 2.4ghz o un cable (¡que además es mucho mejor para la latencia!). ¡Personalmente me encanta el [Lofree Flow84](https://www.lofree.co/products/lofree-flow-the-smoothest-mechanical-keyboard)!
 
 ### Instalar para otro propietario
 

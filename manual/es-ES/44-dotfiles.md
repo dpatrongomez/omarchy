@@ -14,7 +14,7 @@ La forma más fácil de entrar es el menú de Omarchy (`Super + Space`): _Config
 | `~/.config/hypr/hyprland.lua` | La configuración principal de Hyprland. Carga los valores predeterminados de Omarchy más tus archivos de anulación siguientes. [Más información sobre las configuraciones de Hyprland](https://wiki.hypr.land/Configuring/).  |
 | `~/.config/hypr/bindings.lua` | Tus propios atajos de teclado y anulaciones de los valores predeterminados. |
 | `~/.config/hypr/monitors.lua` | Configuración del monitor que el panel del monitor no cubre, como la rotación, modos adicionales o mantener un monitor apagado. |
-| `~/.config/hypr/input.lua` | Controla la distribución de tu teclado y la configuración de tu mouse y trackpad. |
+| `~/.config/hypr/input.lua` | Controla la distribución de tu teclado y la configuración de tu ratón y trackpad. |
 | `~/.config/hypr/looknfeel.lua` | Controla los espacios, los bordes, las animaciones y el resto de la apariencia. |
 | `~/.config/hypr/autostart.lua` | Controla los procesos adicionales que se inician con la sesión. |
 | `~/.config/omarchy/shell.json` | Controla el shell de Omarchy: la posición de la barra, el diseño y los widgets, además de los tiempos del protector de pantalla, el bloqueo y la inactividad. |

@@ -26,7 +26,7 @@ Si no quieres programas como Obsidian o LibreOffice ni ninguna de las demás cos
 
 - **Un paquete a la vez:** ejecuta _Eliminar > Paquete_ para ver cada paquete que está instalado. Selecciona con `Tab` los que quieras eliminar, luego elimina todo lo que seleccionaste con `Return`.
 - **Aplicaciones web:** usa _Eliminar > Aplicación web_ para eliminar cualquiera de las aplicaciones web preinstaladas que no quieras.
-- **Todo de una vez:** ejecuta _Eliminar > Preinstalados_ para sacar todos los extras preinstalados (aplicaciones web, TUIs y aplicaciones opcionales) de un jalón. Los atajos de teclado que las abrían desaparecen con ellas, así que te quedas con una pizarra limpia de asignaciones para llenarla con las tuyas en _Configuración > Teclado > Atajos de teclado_.
+- **Todo de una vez:** ejecuta _Eliminar > Preinstalados_ para sacar todos los extras preinstalados (aplicaciones web, TUIs y aplicaciones opcionales) de una vez. Los atajos de teclado que las abrían desaparecen con ellas, así que te quedas con una pizarra limpia de asignaciones para llenarla con las tuyas en _Configuración > Teclado > Atajos de teclado_.
 
 ### ¿Cómo deshago una actualización que salió mal?
 
@@ -44,7 +44,7 @@ Consulta [arranque dual con Windows](04-dual-boot-install.md). Para ejecutar Win
 
 ### ¿Cómo cambio entre distribuciones de teclado?
 
-Elige las distribuciones que quieras en _Configuración > Teclado > Entradas de teclado_ en el menú de Omarchy, luego pulsa `Super + I` para recorrerlas y `Super + Shift + I` para regresar. La barra superior muestra tu distribución actual una vez que tienes más de una, y también puedes hacer clic en ella para cambiar. Consulta [Teclado, mouse y trackpad](35-keyboard-mouse-trackpad.md).
+Elige las distribuciones que quieras en _Configuración > Teclado > Entradas de teclado_ en el menú de Omarchy, luego pulsa `Super + I` para recorrerlas y `Super + Shift + I` para volver. La barra superior muestra tu distribución actual una vez que tienes más de una, y también puedes hacer clic en ella para cambiar. Consulta [Teclado, ratón y trackpad](35-keyboard-mouse-trackpad.md).
 
 ### ¿Cómo cambio el formato del reloj a 12 horas?
 
@@ -74,7 +74,7 @@ _Activar > Prueba de velocidad > Prueba de velocidad de disco_ mide la velocidad
 
 ### ¿Cómo añado una impresora?
 
-La impresión está configurada y funcionando desde el inicio, pero las impresoras en la red no aparecen solas, así que agregas cada una tú mismo:
+La impresión está configurada y funcionando desde el inicio, pero las impresoras en la red no aparecen solas, así que añades cada una tú mismo:
 
 1. Abre _Configuración de impresión_ desde la cuadrícula de apps (`Super + Alt + Space`).
 2. Elige _Agregar_ y dale un momento para buscar. Una impresora conectada por USB, y la mayoría de las impresoras de red, se encuentran por ti.

@@ -84,7 +84,7 @@ Aparecen dos widgets más en la barra superior solo cuando instalas el servicio 
 
 El panel de **Tailscale** conecta y desconecta tu tailnet (la red privada que Tailscale crea con tus máquinas), cambia entre cuentas y elige un nodo de salida, una máquina por la que sale tu tráfico de internet (tanto tus propias máquinas como las regiones de Mullvad aparecen en esa lista).
 
-También explora tus máquinas. Con una seleccionada, `s` le envía archivos por Taildrop, la transferencia de archivos de Tailscale, que es la manera más rápida de mover un archivo a tu teléfono o a otra portátil. `c` copia la IP de la máquina, `n` su nombre y `d` su nombre DNS completo. También hay un botón de envío en cada fila de máquina, por si prefieres hacer clic. Lo mismo desde la terminal es `omarchy tailscale send <machine> [file...]`. Consulta [redes](36-networking.md) para saber más.
+También explora tus máquinas. Con una seleccionada, `s` le envía archivos por Taildrop, la transferencia de archivos de Tailscale, que es la manera más rápida de mover un archivo a tu teléfono o a otro portátil. `c` copia la IP de la máquina, `n` su nombre y `d` su nombre DNS completo. También hay un botón de envío en cada fila de máquina, por si prefieres hacer clic. Lo mismo desde la terminal es `omarchy tailscale send <machine> [file...]`. Consulta [redes](36-networking.md) para saber más.
 
 El panel de **Dropbox** gestiona el inicio de sesión, muestra cuánto almacenamiento has usado y enumera los archivos sincronizados recientemente.
 
@@ -108,7 +108,7 @@ Si el sonido sigue saliendo del portátil después de que se conectan los auricu
 
 El panel de Audio tiene tres partes:
 
-- _SALIDA_ tiene el volumen y todos los lugares por los que puede salir el sonido: los altavoces del portátil, auriculares, un monitor por HDMI, una bocina Bluetooth. Haz clic en uno para enviar todo ahí, incluido lo que ya se está reproduciendo.
+- _SALIDA_ tiene el volumen y todos los lugares por los que puede salir el sonido: los altavoces del portátil, auriculares, un monitor por HDMI, un altavoz Bluetooth. Haz clic en uno para enviar todo ahí, incluido lo que ya se está reproduciendo.
 - _ENTRADA_ hace lo mismo con los micrófonos.
 - _FUENTES_ enumera cada app que está emitiendo sonido ahora mismo con un volumen propio, para que puedas bajarle a una pestaña del navegador o a un juego sin tocar el resto. Solo aparece mientras algo se está reproduciendo.
 
@@ -196,6 +196,6 @@ Cada widget es una entrada en uno de los cinco arreglos de disposición, y su co
 
 `center` es la caja en el centro de la barra: todo lo que está en ella se centra en la pantalla como un solo grupo. `centerBegin` y `centerEnd` cuelgan de cada lado de la caja, que es como el reloj se queda justo en el centro aun cuando el tiempo y la insignia de actualización van y vienen. Pon más de un componente en `center` y se centran juntos; déjalo vacío y `centerBegin` y `centerEnd` se encuentran en el centro de la barra.
 
-Una regla que vale la pena interiorizar: **en cuanto tienes tu propio `shell.json`, ese es el que cuenta**. Hasta que personalizas algo, la shell lee el archivo por defecto de Omarchy. En el momento en que arrastras un widget, ejecutas `omarchy bar` o editas el archivo tú mismo, es tuyo. Omarchy no fusiona sus valores por defecto en tu archivo, así que los nuevos widgets por defecto en futuras versiones de Omarchy no aparecerán en tu barra automáticamente. `omarchy bar defaults` regresa la disposición de fábrica cuando quieras empezar de cero.
+Una regla que vale la pena interiorizar: **en cuanto tienes tu propio `shell.json`, ese es el que cuenta**. Hasta que personalizas algo, la shell lee el archivo por defecto de Omarchy. En el momento en que arrastras un widget, ejecutas `omarchy bar` o editas el archivo tú mismo, es tuyo. Omarchy no fusiona sus valores por defecto en tu archivo, así que los nuevos widgets por defecto en futuras versiones de Omarchy no aparecerán en tu barra automáticamente. `omarchy bar defaults` devuelve la disposición de fábrica cuando quieras empezar de cero.
 
 El mismo archivo también guarda tus tiempos de inactividad en el nivel superior, fuera de la clave `bar`. Consulta [inactividad](16-toggles-idle-screensaver.md#idle).
