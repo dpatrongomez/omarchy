@@ -62,7 +62,7 @@ Todo comando también admite `--help`, tanto si consultas un grupo completo (`om
 
 ### Abrir el menú desde la terminal
 
-El menú de Omarchy también se puede controlar mediante scripts, lo que viene muy bien para tus propios atajos de teclado. `omarchy menu` lo abre en la raíz, y puedes saltar directo a cualquier punto del árbol nombrándolo: `omarchy menu summon appearance.theme` va directo al selector de temas, `omarchy menu toggle system` abre el menú del sistema y lo vuelve a cerrar si ya está abierto, y `omarchy menu close` lo oculta.
+El menú de Omarchy también se puede controlar mediante scripts, lo que viene muy bien para tus propios atajos de teclado. `omarchy menu` lo abre en la raíz, y puedes saltar directo a cualquier punto del árbol nombrándolo: `omarchy menu summon theme` va directo al selector de temas, `omarchy menu toggle system` abre el menú del sistema y lo vuelve a cerrar si ya está abierto, y `omarchy menu close` lo oculta.
 
 ### Diagnósticos
 

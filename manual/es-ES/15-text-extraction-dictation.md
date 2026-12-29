@@ -12,13 +12,14 @@ Esto resulta muy útil para sacar direcciones de los pies de las imágenes o nú
 
 ### Dictado
 
-Mantén pulsada `Right Alt` y habla, y el texto dictado aparece en el área de entrada enfocada cuando sueltas la tecla. O pulsa `Alt + Space` para empezar a dictar y de nuevo para detenerte.
+Mantén pulsada `Right Alt` y habla, y el texto dictado aparece en el área de entrada enfocada. O pulsa `Alt + Space` para empezar a dictar y de nuevo para detenerte.
 
-Se admiten tres backends de dictado (los programas que hacen la transcripción), y las mismas teclas de acceso rápido funcionan con todos. Elige uno en _Configurar > Predeterminados > Dictado_ en el menú de Omarchy. Al seleccionar un backend, se instala si es necesario y se establece como el predeterminado para el dictado.
+Se admiten cuatro backends de dictado (los programas que hacen la transcripción), y las mismas teclas de acceso rápido funcionan con todos. Elige uno en _Configurar > Predeterminados > Dictado_ en el menú de Omarchy. Al seleccionar un backend, se instala si es necesario y se establece como el predeterminado para el dictado.
 
 | Backend | Cómo funciona | Configuración |
 | --- | --- | --- |
-| [Superwhisper](https://superwhisper.com/) | El predeterminado en instalaciones nuevas, usa procesamiento en la nube sin descargas de modelos sin conexión | Su propia ventana de configuración, donde eliges procesamiento en la nube o local. Se mantiene actualizado con `omarchy update` |
+| [Superwhisper](https://superwhisper.com/) | El predeterminado en instalaciones nuevas en todos los demás idiomas, usa procesamiento en la nube sin descargas de modelos sin conexión | Su propia ventana de configuración, donde eliges procesamiento en la nube o local. Se mantiene actualizado con `omarchy update` |
+| [Omarchy](https://github.com/omacom/omarchy-dictation) | El predeterminado en instalaciones nuevas en alemán, árabe, chino, coreano, español, francés, griego, inglés, italiano, japonés, neerlandés, polaco, portugués y vietnamita, y detecta por sí solo cuál de ellos hablas. Se ejecuta por completo en tu equipo, sin cuenta ni servicio en segundo plano. Una descarga de 430MB, más unos 440MB en Intel Panther Lake, donde se ejecuta en la NPU. También elimina los «eh» y los arranques en falso | Nada que configurar. Escribe en cada pausa mientras hablas. Mientras escucha, la música y los vídeos se pausan, aparece un icono de micrófono en la barra superior y un resplandor sigue tu voz a lo largo del borde inferior de la ventana |
 | [Voxtype](https://voxtype.io/) | Se ejecuta en tu ordenador. Carga un modelo básico en inglés que ocupa 150MB | Cambia el modelo con `voxtype setup model`, y otros ajustes en `~/.config/voxtype/config.toml` |
 | [Hex](https://anoma.ly/hex/) | Se ejecuta en tu ordenador. Descarga su modelo de voz durante la configuración y se ejecuta como el servicio de usuario `hex.service` | Abre su ventana desde el icono de la bandeja en la barra superior o ejecutando `hex` para cambiar el modelo y otros ajustes |
 

@@ -28,9 +28,11 @@ omarchy plugin disable omarchy.weather
 
 La barra en sí es un plugin sin estado desactivado. Siempre hay exactamente una barra, así que la reemplazas al habilitar otra. Dónde van los widgets en la barra se explica en [la barra superior](09-the-top-bar.md).
 
+Las solicitudes de autorización del escritorio de Omarchy (Polkit) necesitan la pantalla de bloqueo para confirmar que tu sesión está desbloqueada. Si desactivas `omarchy.lock` sin un sustituto que funcione, el escritorio rechaza las solicitudes sin mostrar ningún aviso, incluso mientras lo estás usando. Ejecuta `omarchy plugin enable omarchy.lock` y repite la acción. Esto no cambia cómo funciona `sudo` en una terminal.
+
 ## Añadir un plugin que hizo otra persona
 
-Empieza en [plugins.omarchy.org](https://plugins.omarchy.org), el marketplace de plugins del shell de Omarchy. Un plugin de terceros es solo un repositorio git con un `manifest.json` en su raíz, así que añades uno con su URL, desde _Configurar > Plugins > Añadir plugin_ o la terminal:
+Empieza en [plugins.omarchy.org](https://plugins.omarchy.org), el marketplace de plugins del shell de Omarchy. Un plugin de terceros es solo un repositorio git con un `manifest.json` en su raíz, así que añades uno con su URL, desde _Configurar > Plugins > Añadir_ o la terminal:
 
 ```
 omarchy plugin add https://github.com/acme/omarchy-weather.git --enable
@@ -67,7 +69,7 @@ Esta es mi parte favorita. Si quieres cambiar cómo se comporta un widget integr
 omarchy plugin clone omarchy.clock
 ```
 
-Eso copia todo el plugin a `~/.config/omarchy/plugins/dhh.clock` (tu nombre de usuario, no el mío), lo renombra a "My Clock", lo habilita y cambia el shell del integrado a tu copia, manteniendo la posición y la configuración de un widget de barra ya existente. Añade `--edit` para abrir el nuevo directorio en tu `$EDITOR` de inmediato, que es lo que el menú _Configurar > Plugins > Clonar plugin_ hace por ti.
+Eso copia todo el plugin a `~/.config/omarchy/plugins/dhh.clock` (tu nombre de usuario, no el mío), lo renombra a "My Clock", lo activa y cambia el shell del integrado a tu copia, manteniendo la posición y la configuración de un widget de barra ya existente. Añade `--edit` para abrir el nuevo directorio en tu `$EDITOR` de inmediato, que es lo que el menú _Configurar > Plugins > Clonar_ hace por ti.
 
 El prefijo de nombre de usuario mantiene el id de tu clon como tuyo, así que compartirlo no choca con el de nadie más. Todo lo que se refería a `omarchy.clock` se redirige a tu clon, así que nada más necesita actualizarse. Y si haces un desastre, `omarchy plugin remove dhh.clock` vuelve a poner el integrado.
 

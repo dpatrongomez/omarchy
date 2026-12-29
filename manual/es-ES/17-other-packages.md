@@ -43,4 +43,4 @@ No aparecerá en el menú de Omarchy ni en la cuadrícula de aplicaciones, y se 
 
 La forma más rápida de quitar una app es desde la cuadrícula de aplicaciones (`Super + Alt + Space`): haz clic derecho en la app, o selecciónala y pulsa `Delete`. Esto funciona ya sea que venga de un paquete, de un Flatpak o que sea una de tus [aplicaciones web](19-web-apps.md).
 
-Casi todo lo que instalas desde el menú _Instalar_ tiene una opción correspondiente en _Quitar_, y _Quitar > Paquete_ se encarga de cualquier otra cosa.
+Casi todo lo que instalas desde el menú _Instalar_ tiene una opción correspondiente en _Quitar_, y _Quitar > Paquete_ se encarga de cualquier otra cosa. Desinstalar una app te pide la contraseña y te avisa cuando ha desaparecido.

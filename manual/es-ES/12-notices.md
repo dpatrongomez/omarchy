@@ -1,6 +1,6 @@
 # Notificaciones y avisos
 
-Las notificaciones de las apps y del propio Omarchy llegan a la esquina superior derecha de la pantalla enfocada. Los avisos son notificaciones que pides con un atajo de teclado: la fecha y la hora, el estado de la batería y el clima actual.
+Las notificaciones de las apps y del propio Omarchy llegan a la esquina superior derecha de la pantalla enfocada, salvo que tu tema las coloque en otra. Los avisos son notificaciones que pides con un atajo de teclado: la fecha y la hora, el estado de la batería y el tiempo actual.
 
 ## Notificaciones
 

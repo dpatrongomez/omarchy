@@ -12,9 +12,9 @@ Por defecto, los iconos de la bandeja, como Dropbox, 1Password o Steam, están o
 
 ### Esquinas redondeadas en las ventanas
 
-El diseño predeterminado de Omarchy es de esquinas cuadradas, pero si quieres suavizarlo un poco, elige _Apariencia > Ventanas > Esquinas de ventana > Esquinas redondas_ en el menú de Omarchy, o ejecuta `omarchy hyprland corners rounded`. _Esquinas del tema_ vuelve a lo que use el tema.
+El diseño predeterminado de Omarchy es de esquinas cuadradas, pero si quieres suavizarlo un poco, elige _Apariencia > Ventanas > Esquinas > Redondeadas_ en el menú de Omarchy, o ejecuta `omarchy hyprland corners rounded`. _Tema_ vuelve a lo que use el tema.
 
-Para elegir tu propio radio, quédate en _Esquinas del tema_ (`omarchy hyprland corners theme`), ya que Rounded y Sharp se cargan después de tu configuración y la sobrescriben. Luego quita el comentario de rounding en `~/.config/hypr/looknfeel.lua`:
+Para elegir tu propio radio, quédate en _Tema_ (`omarchy hyprland corners theme`), ya que Rounded y Sharp se cargan después de tu configuración y la sobrescriben. Luego quita el comentario de rounding en `~/.config/hypr/looknfeel.lua`:
 
 ```lua
 hl.config({
@@ -27,7 +27,7 @@ hl.config({
 
 ### Eliminar los espacios entre ventanas
 
-En las pantallas de portátil, algunas personas prefieren no desperdiciar ni un píxel en espacios entre ventanas (ni siquiera en una barra superior, que puedes desactivar con `Super + Shift + Space`). Desactiva todos los espacios y bordes con _Apariencia > Ventanas > Desactivar espacios entre ventanas_ en el menú de Omarchy, o con `Super + Shift + Backspace`. Quedan desactivados hasta que los vuelvas a activar.
+En las pantallas de portátil, algunas personas prefieren no desperdiciar ni un píxel en espacios entre ventanas (ni siquiera en una barra superior, que puedes desactivar con `Super + Shift + Space`). Desactiva todos los espacios y bordes con _Apariencia > Ventanas > Espacios desactivados_ en el menú de Omarchy, o con `Super + Shift + Backspace`. Quedan desactivados hasta que los vuelvas a activar.
 
 ### Hacer las cosas más fáciles de ver
 
@@ -37,7 +37,7 @@ Omarchy tiene varios ajustes para cuando la pantalla es difícil de leer o está
 - **Texto más grande en todos lados.** El panel de pantalla en la barra superior tiene un ajuste de tamaño de texto que escala el texto en los menús y paneles propios de Omarchy, en las apps y en las terminales, sin hacer todo lo demás más grande. `omarchy display text size 16` lo hace desde una terminal, y `omarchy display text size reset` vuelve al valor anterior.
 - **Todo más grande.** `Super + /` aumenta la escala de la pantalla paso a paso y `Super + Alt + /` la reduce. Consulta [monitores](34-monitors.md).
 - **Sin movimiento.** _Apariencia > Desactivar animaciones_ en el menú de Omarchy desactiva las animaciones, el desenfoque y las sombras.
-- **Ventanas sólidas.** _Apariencia > Ventanas > Opacidad de ventana > Ventanas opacas_ impide que se vea cualquier cosa a través de lo que estás leyendo.
+- **Ventanas sólidas.** _Apariencia > Ventanas > Opacidad > Opaco_ impide que se vea cualquier cosa a través de lo que estás leyendo.
 - **Dictado en lugar de escribir.** Mantén pulsada `Right Alt` y habla. Consulta [dictado](15-text-extraction-dictation.md).
 
 Omarchy no incluye un lector de pantalla, un teclado en pantalla ni teclas persistentes.

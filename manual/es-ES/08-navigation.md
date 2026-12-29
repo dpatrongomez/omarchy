@@ -111,14 +111,25 @@ El menú del botón de apps, _Apariencia_ en el menú de Omarchy y los comandos 
 
 | Configuración | Qué hace | En el menú de Omarchy | Desde una terminal |
 | --- | --- | --- | --- |
-| _Posición_ | Elige el borde de la pantalla en el que va el dock | _Apariencia > Dock > Posición del dock_ | `omarchy dock position left` |
+| _Posición_ | Elige el borde de la pantalla en el que va el dock | _Apariencia > Dock > Posición_ | `omarchy dock position left` |
 | _Diseño_ | Establece [el diseño predeterminado](#the-default-layout) | _Apariencia > Distribución de espacios_ | `omarchy hyprland workspace layout default scrolling` |
-| _Visibilidad_ | Mantiene el dock siempre visible, hace que la primera app lo oculte o lo mantiene siempre oculto | _Apariencia > Dock > Visibilidad del Dock_ | `omarchy dock visibility always` |
-| _Fondo_ | Mantiene los iconos siempre _Vidriosos_ o _Transparentes_ | _Apariencia > Dock > Fondo del Dock_ | `omarchy dock background glassy` |
+| _Visibilidad_ | Mantiene el dock siempre visible, hace que la primera app lo oculte o lo mantiene siempre oculto | _Apariencia > Dock > Visibilidad_ | `omarchy dock visibility always` |
+| _Fondo_ | Mantiene los iconos siempre en _Cristalino_ o _Transparente_ | _Apariencia > Dock > Fondo_ | `omarchy dock background glassy` |
 
 A menos que configures un fondo, los iconos quedan sueltos sobre un espacio de trabajo vacío, y sobre una repisa vidriosa que difumina lo que haya detrás de ellos en cuanto el espacio de trabajo tiene una ventana.
 
-Para apagar el dock, usa _Apariencia > Dock > Visibilidad del Dock > Desactivar Dock_ o `omarchy dock visibility off`.
+Para desactivar el dock, usa _Apariencia > Dock > Visibilidad > Desactivar_ o `omarchy dock visibility off`. Entonces solo aparece mientras haya una ventana minimizada, para que puedas recuperarla, salvo que la barra tenga una [lista de ventanas o una barra de menús](09-the-top-bar.md#a-taskbar-or-a-menu-bar).
+
+### Iconos de escritorio
+
+El escritorio viene vacío. _Apariencia > Iconos de escritorio_ coloca iconos en su lado izquierdo o derecho: tu equipo, la carpeta personal, documentos, disco, red, navegador, terminal, configuración y papelera. Haz doble clic en uno para abrirlo.
+
+Para tener solo algunos, nombra los que quieras, en orden:
+
+```bash
+omarchy desktop icons left home documents trash
+omarchy desktop icons off
+```
 
 ### Agrupar ventanas
 
@@ -142,7 +153,9 @@ Funciona bien para controles o una terminal con la que quieres interactuar rápi
 
 Por último, hay una consola Quake de media altura que se despliega sobre el espacio de trabajo en el que estás actualmente. Actívala y desactívala con `Super + the key above Tab` (acento grave en las distribuciones de EE. UU.) y coloca una ventana ahí con `Super + Shift + the key above Tab`.
 
-La primera vez que se abre, inicia tu [agente](32-ai.md) predeterminado, o te pide elegir uno si aún no has elegido ninguno. Mientras la consola tiene una sola ventana, se despliega como un panel centrado en lugar de abarcar toda la pantalla. Pon una segunda app en ella y vuelve al ancho completo, para que las dos tengan espacio para estar lado a lado.
+La primera vez que se abre, inicia una terminal. Si prefieres tener ahí tu [agente](32-ai.md) predeterminado, elígelo en _Configurar > Teclado > Qconsole_. Los equipos instalados antes de que existiera este ajuste siguen con el agente hasta que lo cambies.
+
+Mientras la consola tiene una sola ventana, se despliega como un panel centrado en lugar de abarcar toda la pantalla. Pon una segunda app en ella y vuelve al ancho completo, para que las dos tengan espacio para estar lado a lado.
 
 Para sacar una ventana del scratchpad o de la consola, envíala directamente a otro espacio de trabajo con algo como `Super + Shift + 1`.
 

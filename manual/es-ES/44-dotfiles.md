@@ -5,7 +5,7 @@ Casi todo en Omarchy está establecido en archivos de texto plano, y cambiar tu 
 - `~/.config` guarda tus archivos, para tus cambios. Las actualizaciones los dejan en paz, excepto en la rara ocasión en que una actualización tiene que restaurar una configuración a su original, y entonces tu versión se conserva junto a ella como un archivo `.bak.<timestamp>`.
 - `/usr/share/omarchy` guarda los valores predeterminados propios de Omarchy. No edites estos: pertenecen al paquete de Omarchy, así que tus cambios simplemente se sobrescribirán en la siguiente actualización. Para cambiar un valor predeterminado, anula su valor en `~/.config` en su lugar.
 
-La forma más fácil de entrar es el menú de Omarchy (`Super + Space`): _Configurar > Teclado > Atajos de teclado_, _Configurar > Entrada_ y _Configurar > Configuración > [archivo]_ abren las configuraciones clave en tu editor (Plain en instalaciones nuevas, Neovim en máquinas instaladas antes de 4.6; cámbialo en _Configurar > Predeterminados > Editor_). Cuando editas un archivo de esta manera, todo lo que necesita reiniciarse se reinicia por ti cuando cierras el editor.
+La forma más fácil de entrar es el menú de Omarchy (`Super + Space`): _Configurar > Teclado > Atajos de teclado_, _Configurar > Hardware > Entrada_ y _Configurar > Configuración > [archivo]_ abren las configuraciones clave en tu editor (Plain en instalaciones nuevas, Neovim en máquinas instaladas antes de 4.6; cámbialo en _Configurar > Predeterminados > Editor_). Cuando editas un archivo de esta manera, todo lo que necesita reiniciarse se reinicia por ti cuando cierras el editor.
 
 ### Los archivos clave
 
