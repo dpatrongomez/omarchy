@@ -242,7 +242,7 @@ Estos funcionan en todas partes, incluida la terminal. Consulta [portapapeles](1
 | `Super + Ctrl + Print Screen` | Extracción de texto al portapapeles |
 | `Super + Alt + [` | Hacer más pequeña la superposición de la cámara web mientras grabas |
 | `Super + Alt + ]` | Hacer más grande la superposición de la cámara web mientras grabas |
-| `Alt + Shift + L` | Copiar la URL actual desde la webapp o Chromium |
+| `Alt + Shift + L` | Copiar la URL actual desde la app web o el navegador |
 | `Alt + Shift + D` | Descargar el vídeo de la página actual a `~/Videos` |
 | `Alt + Space` | Iniciar/detener el dictado (requiere _Configurar > Predeterminados > Dictado_) |
 | `Right Alt` | Mantener pulsada para dictar (requiere _Configurar > Predeterminados > Dictado_) |
@@ -271,7 +271,7 @@ Todas las opciones de captura también están disponibles en _Activar > Capturar
 | `Super + Backspace` | Alternar la transparencia en una ventana |
 | `Super + Ctrl + Backspace` | Alternar la relación de aspecto cuadrada de una sola ventana |
 
-Añade tus propias imágenes de fondo con _Instalar > Estilo > Fondo_ en el menú de Omarchy.
+Añade tus propias imágenes de fondo con _Apariencia > Fondo > Instalar_ en el menú de Omarchy.
 
 Todas las opciones de estilo también están disponibles en _Apariencia_ en el menú Omarchy (`Super + Space`).
 

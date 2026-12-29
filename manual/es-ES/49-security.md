@@ -19,15 +19,21 @@ Una instalación cifrada tiene dos contraseñas: una desbloquea la unidad al arr
 
 ## sudo sin contraseña
 
-A veces quieres que `sudo` deje de pedirla, con mayor frecuencia cuando un agente de IA está haciendo un tramo largo de trabajo del sistema por ti. _Configurar > Seguridad > Sudo sin contraseña_ lo activa, y permanece activado, también entre reinicios, hasta que lo desactives. Un icono rojo de advertencia se muestra junto a los demás indicadores en la barra superior todo el tiempo. Haz clic en él, o ejecuta el comando otra vez, para desactivar sudo sin contraseña. Desde una terminal, es `omarchy security passwordless sudo`.
+A veces quieres que `sudo` deje de pedirla, con mayor frecuencia cuando un agente de IA está haciendo un tramo largo de trabajo del sistema por ti. _Configurar > Seguridad > Sudo sin contraseña_ lo activa, y permanece activado, también entre reinicios, hasta que lo desactives. Un icono de advertencia, rojo en la mayoría de los temas, se muestra junto a los demás indicadores en la barra superior todo el tiempo. Haz clic en él, o ejecuta el comando otra vez, para desactivar sudo sin contraseña. Desde una terminal, es `omarchy security passwordless sudo`.
 
 Si el comando informa de un error de autorización o de limpieza, resuélvelo antes de intentarlo otra vez: un error no significa que sudo sin contraseña esté desactivado.
 
 Tenlo claro: mientras está activado, cualquier cosa que se ejecute como tu usuario puede hacer cualquier cosa como root sin que se le pregunte. Ese es todo el punto, y también es todo el riesgo.
 
+## Bloqueo de disco
+
+En un ordenador con un chip de seguridad TPM 2.0, _Configurar > Seguridad > Bloqueo de disco_ vincula tu disco cifrado a este ordenador. Sigues escribiendo la misma contraseña de disco al arrancar, pero solo funciona junto con el chip, así que alguien que extraiga el disco, o lo copie, no puede abrirlo solo con la contraseña. Una instalación nueva normalmente lo activa por sí sola cuando el ordenador lo admite, pero lo deja desactivado en un disco cifrado que hayas preparado tú.
+
+Al activarlo recibes una clave de recuperación, salvo que el disco ya tenga una. Guárdala en tu gestor de contraseñas: abre el disco si alguna vez el chip se reinicia o se sustituye. Elige Bloqueo de disco otra vez para desactivarlo, cosa que deberías hacer antes de mover el disco a otro ordenador o de cambiar la placa base. En una terminal, `omarchy security tpm` hace lo mismo.
+
 ## Inicio de sesión sin contraseña
 
-Algunas máquinas tienen que arrancar sin que haya nadie ahí para escribir la contraseña del disco: una máquina remota, un servidor en casa o una que le entregaste a un agente. _Configurar > Seguridad > Inicio de sesión sin contraseña_ coloca una llave que desbloquea el disco dentro de la imagen de arranque, para que la máquina arranque directo a tu escritorio. Al despertar de la suspensión también deja de pedirte tu contraseña. Permanece activado, con un icono rojo de advertencia en la barra superior, hasta que hagas clic en ese icono o lo ejecutes otra vez para desactivarlo, lo que elimina la clave del disco.
+Algunas máquinas tienen que arrancar sin que haya nadie ahí para escribir la contraseña del disco: una máquina remota, un servidor en casa o una que le has entregado a un agente. _Configurar > Seguridad > Inicio de sesión sin contraseña_ coloca una clave que desbloquea el disco dentro de la imagen de arranque, para que la máquina arranque directamente en tu escritorio. Al despertar de la suspensión también deja de pedirte tu contraseña. Permanece activado, con un icono de advertencia en la barra superior, hasta que hagas clic en ese icono o lo ejecutes otra vez para desactivarlo, lo que elimina la clave del disco.
 
 Mientras está activado, el cifrado ya no protege la máquina contra alguien que se la lleva: la clave viaja con ella. Actívalo solo por el tiempo que lo necesites. (Para instalaciones sin intervención de este tipo de máquinas, consulta [instalaciones desatendidas](06-unattended-installs.md).)
 
@@ -41,11 +47,11 @@ Un ordenador sin un TPM, como una Mac con Apple Silicon, no recibe una llave de 
 
 Para usar la clave entre tus ordenadores, inicia sesión con `gh auth login` para mostrar Publish y Revoke en el menú SSH.
 
-1. Elige _Configurar > Seguridad > SSH > Publicar clave SSH en GitHub_ en cada ordenador, o ejecuta `omarchy security ssh publish`. Crea la clave si aún no hay una, la copia y abre la página de GitHub para añadirla. Ponle como título el nombre del ordenador, para que puedas distinguirlas. Eso también es lo que te permite hacer `git push` por SSH.
-2. En un ordenador en la que quieras iniciar sesión, elige _Configurar > Seguridad > SSH > Permitir accesos SSH_ y elige tomar tus llaves de GitHub.
-3. Cuando añadas o retires un ordenador, elige _Configurar > Seguridad > SSH > Sincronizar claves SSH de GitHub_ (o ejecuta `omarchy security ssh sync`) en aquellas en las que inicias sesión. Añade las llaves publicadas desde entonces y elimina las que borraste de GitHub. Las llaves que añadiste a mano se quedan como están. Cada cuenta está fijada a su ID de cuenta de GitHub, así que si alguien más llega a tomar tu nombre de usuario, la sincronización se niega en lugar de dejar entrar sus llaves. Después de cambiar el nombre de tu propia cuenta, sincroniza el nuevo nombre.
+1. Elige _Configurar > Seguridad > SSH > Publicar clave en GitHub_ en cada ordenador, o ejecuta `omarchy security ssh publish`. Crea la clave si aún no hay una, la copia y abre la página de GitHub para añadirla. Ponle como título el nombre del ordenador, para que puedas distinguirlas. Eso también es lo que te permite hacer `git push` por SSH.
+2. En un ordenador en el que quieras iniciar sesión, elige _Configurar > Seguridad > SSH > Permitir accesos_ y elige traer tus claves de GitHub.
+3. Cuando añadas o retires un ordenador, elige _Configurar > Seguridad > SSH > Sincronizar claves desde GitHub_ (o ejecuta `omarchy security ssh sync`) en aquellos en los que inicias sesión. Añade las claves publicadas desde entonces y elimina las que hayas borrado de GitHub. Las claves que añadiste a mano se quedan como están. Cada cuenta está fijada a su ID de cuenta de GitHub, así que si alguien llega a quedarse con tu nombre de usuario, la sincronización se niega en lugar de dejar entrar sus claves. Después de cambiar el nombre de tu propia cuenta, sincroniza el nuevo nombre.
 
-Para retirar un ordenador, o bloquear una que perdiste, elige _Configurar > Seguridad > SSH > Revocar clave SSH en GitHub_ (o ejecuta `omarchy security ssh revoke`). Abre la página de GitHub con tus llaves y muestra la huella digital de este ordenador, para que puedas borrar la correcta, y luego sincroniza como en el paso 3. Si borras la última llave en tu cuenta de GitHub, la sincronización se niega en lugar de dejarte fuera, así que elimina su línea `github:` de `~/.ssh/authorized_keys` a mano.
+Para retirar un ordenador, o bloquear uno que has perdido, elige _Configurar > Seguridad > SSH > Revocar clave en GitHub_ (o ejecuta `omarchy security ssh revoke`). Abre la página de GitHub con tus claves y muestra la huella digital de este ordenador, para que puedas borrar la correcta, y luego sincroniza como en el paso 3. Si borras la última clave en tu cuenta de GitHub, la sincronización se niega en lugar de dejarte fuera, así que elimina su línea `github:` de `~/.ssh/authorized_keys` a mano.
 
 Si cada llave en una cuenta sincronizada ya tiene restricciones locales de SSH, la sincronización registra su ID de cuenta de GitHub en un comentario `# omarchy-ssh-sync` en `~/.ssh/authorized_keys`. Elimina ese comentario para dejar de sincronizar manteniendo tus llaves con restricciones.
 
@@ -55,7 +61,7 @@ GitHub elimina las llaves que no se han usado con él durante un año. Un ordena
 
 En un ordenador con un TPM, Omarchy ejecuta un agente SSH de fábrica: el agente TPM, que guarda la clave de este ordenador. Las demás llaves que añades con `ssh-add` van al agente propio de OpenSSH detrás de él, así que un solo agente atiende a ambos, y escribes la frase de contraseña de una llave una vez por inicio de sesión.
 
-Si antes configuraste el agente gcr anterior, Omarchy lo dejó como estaba. Elige _Configurar > Seguridad > SSH > Cambiar SSH a TPM_ para cambiarte, y luego cierra sesión y vuelve a iniciarla. Crea la clave de este ordenador, y si `~/.ssh/config` envía ssh a gcr, apunta esa línea al agente TPM y conserva el archivo anterior como `~/.ssh/config.bak`. Ejecuta `ssh-add path/to/private-key` después de cada inicio de sesión para desbloquear una llave que gcr solía desbloquear desde tu llavero.
+Si antes configuraste el agente gcr anterior, Omarchy lo dejó como estaba. Elige _Configurar > Seguridad > SSH > Cambiar a TPM_ para cambiarte, y luego cierra sesión y vuelve a iniciarla. Crea la clave de este ordenador, y si `~/.ssh/config` envía ssh a gcr, apunta esa línea al agente TPM y conserva el archivo anterior como `~/.ssh/config.bak`. Ejecuta `ssh-add path/to/private-key` después de cada inicio de sesión para desbloquear una clave que gcr solía desbloquear desde tu llavero.
 
 Si usas 1Password para SSH, su línea `IdentityAgent` en `~/.ssh/config` envía ssh más allá de la clave de este ordenador, y `omarchy security ssh key` así lo indica. Elimina esa línea para usar la clave TPM, o conserva ambas: `~/.config/systemd/user/ssh-tpm-agent.service.d/10-omarchy.conf` muestra cómo permitir que el agente TPM también llegue a las llaves de 1Password.
 
@@ -72,7 +78,7 @@ El firewall está activado de forma predeterminada y bloquea todo el tráfico en
 
 Dos cosas más están bloqueadas que quizá esperarías que estuvieran abiertas:
 
-- **SSH está desactivado** hasta que lo actives mediante _Configurar > Seguridad > SSH > Permitir accesos SSH_, que autoriza tu llave SSH, desactiva los inicios de sesión con contraseña y solo entonces abre el puerto 22 (con límite de velocidad contra fuerza bruta). _Detener accesos SSH_ en el mismo menú lo desactiva otra vez.
+- **SSH está desactivado** hasta que lo actives mediante _Configurar > Seguridad > SSH > Permitir accesos_, que autoriza tu clave SSH, desactiva los inicios de sesión con contraseña y solo entonces abre el puerto 22 (con límite de velocidad contra fuerza bruta). _Detener accesos_ en el mismo menú lo desactiva otra vez.
 - **Docker no puede abrir puertos al mundo por accidente.** Omarchy usa la configuración de [ufw-docker](https://github.com/chaifeng/ufw-docker) para evitar que tus contenedores queden expuestos.
 
 ## De dónde proviene tu software
@@ -103,7 +109,7 @@ Puedes encontrar la firma de cualquier versión ISO añadiendo `.sig` a su URL, 
 
 Secure Boot hace que tu ordenador compruebe que el cargador de arranque (el programa pequeño que inicia Omarchy) y el kernel están firmados antes de iniciarlos, así que nada alterado puede cargarse al arrancar. No lo necesitas para el uso diario, pero algunos juegos sí, como [Fortnite](23-gaming.md#fortnite).
 
-Funciona en la mayoría de las PC con Intel y AMD, y en máquinas ARM64 con UEFI con TPM 2.0, ARM SMMU y el kernel ARM64 firmado (`linux-omarchy-efi-signed`, como los portátiles Snapdragon compatibles). No está disponible en Mac, la Raspberry Pi, la Steam Deck, la HP ZBook Ultra G3a 16, ni en máquinas ARM sin TPM 2.0 o sin gestión de llaves de Secure Boot UEFI. La ZBook necesita una solución alternativa para la suspensión que entra en conflicto con Secure Boot.
+Funciona en la mayoría de los PC con Intel y AMD, y en máquinas ARM64 con UEFI con TPM 2.0, ARM SMMU y el kernel ARM64 firmado (`linux-omarchy-efi-signed`, como los portátiles Snapdragon compatibles). No está disponible en Mac, la Raspberry Pi, la Steam Deck, ni en máquinas ARM sin TPM 2.0 o sin gestión de claves de Secure Boot UEFI.
 
 La forma más fácil de configurarlo es _Configurar > Seguridad > Arranque seguro_ en el menú de Omarchy (`Super + Space`), que te guía por la configuración y se reabre después de cada reinicio. Si ese elemento del menú no está ahí, Secure Boot no está disponible en esta instalación. Los pasos siguientes son lo mismo hecho a mano. En placas MSI, comprueba también el ajuste predefinido del firmware en el paso 4 de [Activar Secure Boot](#turn-on-secure-boot).
 

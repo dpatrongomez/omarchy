@@ -95,8 +95,14 @@ Puedes iniciarlo cuando quieras desde _Sistema > Protector de pantalla_ (`Super 
 
 El logotipo que dibuja lo puedes cambiar tú, en _Apariencia > Marca > Protector de pantalla_. Sube un png o svg y Omarchy lo convierte a ASCII. Consulta [marca](42-branding.md).
 
+Ese se llama Efectos de terminal, y es el predeterminado, pero no es el único. Elige _Medusa_ en _Apariencia > Protector de pantalla_ para ver medusas translúcidas nadando hacia la luz, con los colores de tu tema. Al elegir uno se muestra al instante.
+
+_Instalar_, debajo de la lista, añade uno desde un repositorio git (`omarchy screensaver install <url>`), y _Actualizar_ y _Eliminar_ aparecen cuando tienes alguno propio. O pide a tu agente que cree uno desde cero: pídele tostadoras voladoras, un campo de estrellas o lo que recuerdes con cariño, y la skill omarchy-make-screensaver se encarga del resto. Un protector de pantalla hecho por otra persona es código que se ejecuta en tu equipo, como un [plugin](46-shell-plugins.md), así que instala solo de gente en la que confíes. En un equipo sin GPU con la que dibujar, como la mayoría de las máquinas virtuales, Omarchy muestra Efectos de terminal elijas lo que elijas.
+
 ### La pantalla de bloqueo
 
 `Super + Ctrl + L` bloquea la máquina. Eso ejecuta la pantalla de bloqueo del shell de Omarchy, apaga la pantalla, restablece la distribución de tu teclado a la primera para que no escribas tu contraseña en el alfabeto equivocado y, si lo tienes en ejecución, bloquea 1Password al salir.
 
 La pantalla de bloqueo acepta una contraseña, y también aceptará una huella digital una vez que hayas configurado una. Eso, y las demás formas de autenticarte, se explican en [autenticación por hardware](38-hardware-authentication.md).
+
+`omarchy lock screen layout` elige su aspecto: `field` para el campo de contraseña solo, `clock` para un reloj grande encima, `corner` para un reloj pequeño en la esquina, o `splash` para la misma pantalla que desbloquea tu unidad. `omarchy lock screen blur off` deja el fondo de pantalla nítido, y `omarchy-shell lock preview` muestra el resultado sin bloquear. Algunos temas traen su propia pantalla de bloqueo, y la tuya vuelve cuando cambias al siguiente tema. Si eliges otro aspecto por encima del suyo, `omarchy lock screen layout theme` vuelve al del tema.

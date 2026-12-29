@@ -64,6 +64,8 @@ Al hacer clic en un icono de la barra superior se abre un panel, que es una vent
 | `Super + Ctrl + X` | Agentes |
 | `Super + Ctrl + 1-9` | Activar/desactivar el enésimo panel en la sección derecha |
 
+Bluetooth, Audio, Pantalla y Energía también están en el menú de Omarchy en _Configurar > Hardware_, y Wi-Fi en _Configurar > Red_, cada uno mientras su icono esté en la barra.
+
 Los paneles no son meros indicadores. Son donde de verdad se actúa:
 
 - **Audio** tiene un control deslizante de volumen principal, un selector de dispositivo de salida y un mezclador por app, para que puedas bajarle a esa única pestaña del navegador sin tocar todo lo demás.
@@ -108,7 +110,7 @@ Si el sonido sigue saliendo del portátil después de que se conectan los auricu
 
 El panel de Audio tiene tres partes:
 
-- _SALIDA_ tiene el volumen y todos los lugares por los que puede salir el sonido: los altavoces del portátil, auriculares, un monitor por HDMI, un altavoz Bluetooth. Haz clic en uno para enviar todo ahí, incluido lo que ya se está reproduciendo.
+- _SALIDA_ tiene el volumen y todos los lugares por los que puede salir el sonido: los altavoces del portátil, auriculares, un monitor por HDMI, un altavoz Bluetooth. Haz clic en uno para enviar todo ahí, incluido lo que ya se está reproduciendo. Los AirPods con cancelación de ruido también muestran aquí su batería y tres modos de escucha: _Sin ruido_ aísla del mundo, _Adaptativo_ se ajusta a él y _Transparente_ lo deja pasar.
 - _ENTRADA_ hace lo mismo con los micrófonos.
 - _FUENTES_ enumera cada app que está emitiendo sonido ahora mismo con un volumen propio, para que puedas bajarle a una pestaña del navegador o a un juego sin tocar el resto. Solo aparece mientras algo se está reproduciendo.
 
@@ -131,7 +133,9 @@ Si el sonido o Bluetooth deja de funcionar por completo, consulta [solución de 
 
 ## Indicadores
 
-El pequeño grupo en el centro es el widget de indicadores. Son glifos de estado para los modos que activaste: no molestar, luz nocturna, un [recordatorio](13-reminders.md) en cola, una grabación de pantalla activa y mantenerse despierto, además de advertencias rojas mientras sudo sin contraseña o el [inicio de sesión sin contraseña](49-security.md#passwordless-login) esté activado. Se encienden cuando el modo está activo y en caso contrario no estorban. Pasa el cursor justo al lado de ellos, donde se colocarían los inactivos, y esos aparecen atenuados, para que puedas hacer clic en uno y activarlo sin saber su atajo. Hacer clic en uno activo lo vuelve a desactivar. Uno más es solo de estado: una sesión remota se enciende en rojo mientras alguien está conectado a esta máquina a través de gliff. Los modos en sí se tratan en [conmutadores](16-toggles-idle-screensaver.md).
+El pequeño grupo en el centro es el widget de indicadores. Son glifos de estado para los modos que has activado: no molestar, luz nocturna, un [recordatorio](13-reminders.md) en cola, una grabación de pantalla activa y mantenerse despierto, además de advertencias, rojas en la mayoría de los temas, mientras sudo sin contraseña o el [inicio de sesión sin contraseña](49-security.md#passwordless-login) esté activado. Se encienden cuando el modo está activo y en caso contrario no estorban. Pasa el cursor justo al lado de ellos, donde se colocarían los inactivos, y esos aparecen atenuados, para que puedas hacer clic en uno y activarlo sin saber su atajo. Hacer clic en uno activo lo vuelve a desactivar. Uno más es solo de estado: una sesión remota se enciende en rojo mientras alguien está conectado a esta máquina a través de gliff. Los modos en sí se tratan en [conmutadores](16-toggles-idle-screensaver.md).
+
+Mientras [Omarchy Dictation](15-text-extraction-dictation.md) está escuchando, aparece un micrófono en la barra. Haz clic en él para detener la grabación y pegar el texto.
 
 Si prefieres que siempre estén visibles, establece `alwaysShow` en `true` en la entrada `omarchy.indicators` en [el archivo de configuración](#the-config-file). Y si solo te importan algunos de ellos, enumera los que quieres en `items`: `["Dnd", "Reminder", "NightLight"]`. Puedes tener más de un widget de indicadores, para que distintas secciones muestren distintos subconjuntos.
 
@@ -147,7 +151,7 @@ El centro de la barra es una caja: lo que sea que esté en ella permanece centra
 
 Un componente que quieres cerca pero no siempre a la vista puede ir en el cajón de la bandeja: arrástralo a la bandeja y el cajón se abre para recibirlo. Se coloca ahí después de los iconos de las aplicaciones, y aparece siempre que se abre el cajón y mantiene su cajón abierto mientras su panel está abierto. Arrástralo de vuelta a la barra para devolverlo.
 
-Si prefieres elegir desde un menú, _Apariencia > Barra de menú_ tiene la posición, y _Fondo de barra_ elige cómo se dibuja la barra: _Barra opaca_, _Barra cristalina_ (translúcida, con lo que hay detrás desenfocado) o _Barra transparente_.
+Si prefieres elegir desde un menú, _Apariencia > Barra de menú_ tiene la posición, y _Fondo_ elige cómo se dibuja la barra: _Opaco_, _Cristalino_ (translúcido, con lo que hay detrás desenfocado) o _Transparente_.
 
 Todo esto también se puede hacer con comandos, que es lo que quieres para una configuración de [dotfiles](44-dotfiles.md):
 
@@ -167,9 +171,33 @@ omarchy plugin enable omarchy.media --section centerEnd
 omarchy plugin disable omarchy.weather
 ```
 
+### Una barra de tareas o una barra de menús
+
+Hay tres widgets más integrados y desactivados por defecto, para una barra que funcione como la del ordenador del que vienes. Se muestran en una barra situada arriba o abajo.
+
+| Widget | Qué es | Cómo activarlo |
+| --- | --- | --- |
+| Lista de ventanas | Las ventanas del espacio de trabajo, con icono y título. Haz clic en una para enfocarla, o para minimizar aquella en la que estás; el clic central la cierra | `omarchy plugin enable omarchy.window-list` |
+| Barra de menús | Menús para la app en la que estás y sus ventanas, y uno para el sistema cuando el menú de Omarchy no está en la barra | `omarchy plugin enable omarchy.menu-bar` |
+| Título de pantalla | La versión de Omarchy y la memoria libre | `omarchy plugin enable omarchy.screen-title` |
+
+La lista de ventanas y la barra de menús también recuperan las ventanas minimizadas. Sin ninguna de las dos, un dock desactivado aparece mientras haya una ventana minimizada.
+
+El menú de Omarchy puede llevar una palabra junto a su logo, como Start:
+
+```bash
+omarchy bar set omarchy.menu label Start
+```
+
+El menú se abre en el centro de la pantalla. Para que se abra pegado a su botón, como hace un menú de inicio:
+
+```bash
+omarchy bar set omarchy.menu attached true --json
+```
+
 ## Ocultar la barra
 
-`Super + Shift + Space` oculta la barra y la vuelve a mostrar. Los paneles y los atajos siguen funcionando, solo recuperas los píxeles. También está en el menú bajo _Apariencia > Barra de menú > Ocultar barra_.
+`Super + Shift + Space` oculta la barra y la vuelve a mostrar. Los paneles y los atajos siguen funcionando, solo recuperas los píxeles. También está en el menú bajo _Apariencia > Barra de menú > Ocultar_.
 
 ## El archivo de configuración
 

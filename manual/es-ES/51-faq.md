@@ -44,7 +44,7 @@ Consulta [arranque dual con Windows](04-dual-boot-install.md). Para ejecutar Win
 
 ### ¿Cómo cambio entre distribuciones de teclado?
 
-Elige las distribuciones que quieras en _Configurar > Teclado > Entradas de teclado_ en el menú de Omarchy, luego pulsa `Super + I` para recorrerlas y `Super + Shift + I` para volver. La barra superior muestra tu distribución actual una vez que tienes más de una, y también puedes hacer clic en ella para cambiar. Consulta [Teclado, ratón y trackpad](35-keyboard-mouse-trackpad.md).
+Elige las distribuciones que quieras en _Configurar > Teclado > Distribuciones_ en el menú de Omarchy, luego pulsa `Super + I` para recorrerlas y `Super + Shift + I` para volver. La barra superior muestra tu distribución actual una vez que tienes más de una, y también puedes hacer clic en ella para cambiar. Consulta [Teclado, ratón y trackpad](35-keyboard-mouse-trackpad.md).
 
 ### ¿Cómo cambio el formato del reloj a 12 horas?
 
@@ -64,11 +64,11 @@ Ejecuta _Configurar > Región > Zona horaria_ en el menú de Omarchy y elige de 
 
 ### ¿Cómo cambio mi DNS, comparto mi Wi-Fi o compruebo la velocidad de mi conexión?
 
-DNS está en _Configurar > Red > DNS_, _Configurar > Red > Código QR_ muestra un código que un teléfono puede escanear para unirse a tu Wi-Fi, y _Activar > Prueba de velocidad > Prueba de velocidad de red_ mide tu conexión. Consulta [redes](36-networking.md).
+DNS está en _Configurar > Red > DNS_, _Configurar > Red > Código QR_ muestra un código que un teléfono puede escanear para unirse a tu Wi-Fi, y _Activar > Prueba de velocidad > Red_ mide tu conexión. Consulta [redes](36-networking.md).
 
 ### ¿Cómo compruebo lo rápido que es mi disco?
 
-_Activar > Prueba de velocidad > Prueba de velocidad de disco_ mide la velocidad de lectura y escritura en vivo de tu unidad, o `omarchy disk speedtest` desde la terminal.
+_Activar > Prueba de velocidad > Disco_ mide la velocidad de lectura y escritura en vivo de tu unidad, o `omarchy disk speedtest` desde la terminal.
 
 ## Impresoras y pantallas
 

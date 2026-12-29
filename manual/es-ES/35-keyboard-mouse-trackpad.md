@@ -1,14 +1,14 @@
 # Teclado, ratón y trackpad
 
-Los diseños de teclado y los idiomas de entrada se eligen desde el menú de Omarchy (`Super + Space`), en _Configurar > Teclado_. Todo lo más detallado, como la velocidad de repetición de teclas, la sensibilidad del puntero, el desplazamiento natural y los gestos del trackpad, se configura en _Configurar > Entrada_, que abre tu configuración de entrada en tu editor. Todo lo que configures ahí reemplaza los valores predeterminados de Omarchy.
+Las distribuciones de teclado y los idiomas de entrada se eligen desde el menú de Omarchy (`Super + Space`), en _Configurar > Teclado_. Todo lo más detallado, como la velocidad de repetición de teclas, la sensibilidad del puntero, el desplazamiento natural y los gestos del trackpad, se configura en _Configurar > Hardware > Entrada_, que abre tu configuración de entrada en tu editor. Todo lo que configures ahí reemplaza los valores predeterminados de Omarchy.
 
 ## Diseños de teclado
 
-Elige los diseños con los que escribes, como inglés y francés, en _Configurar > Teclado > Entradas de teclado_. Las opciones son las mismas que ofreció el instalador. Si tienes más de uno, pulsa `Super + I` para recorrerlos y `Super + Shift + I` para retroceder, o usa el indicador de teclado que aparece a la derecha de la barra superior.
+Elige las distribuciones con las que escribes, como inglés y francés, en _Configurar > Teclado > Distribuciones_. Las opciones son las mismas que ofreció el instalador. Si tienes más de una, pulsa `Super + I` para recorrerlas y `Super + Shift + I` para retroceder, o usa el indicador de teclado que aparece a la derecha de la barra superior.
 
 ## Ajuste del teclado, el ratón y el trackpad
 
-Hyprland te permite configurar todas tus entradas con gran detalle. Puedes cambiar la repetición del teclado para que sea supersónicamente rápida o hacer que el trackpad use desplazamiento natural. Aquí tienes un ejemplo de lo que debes poner en _Configurar > Entrada_:
+Hyprland te permite configurar todas tus entradas con gran detalle. Puedes cambiar la repetición del teclado para que sea supersónicamente rápida o hacer que el trackpad use desplazamiento natural. Aquí tienes un ejemplo de lo que debes poner en _Configurar > Hardware > Entrada_:
 
 ```lua
 hl.config({
@@ -85,7 +85,7 @@ Desliza en el trackpad para moverte por el escritorio:
 | Cuatro dedos a la izquierda / derecha | Mover la ventana activa al espacio de trabajo anterior / siguiente |
 | Cuatro dedos hacia abajo | Alternar pantalla completa |
 
-Para cambiar uno, desactívalo en _Configurar > Entrada_ antes de añadir tu propio [gesto del trackpad](https://wiki.hypr.land/Configuring/Advanced-and-Cool/Gestures/), ya que Hyprland no aceptará dos gestos con los mismos dedos y la misma dirección:
+Para cambiar uno, desactívalo en _Configurar > Hardware > Entrada_ antes de añadir tu propio [gesto del trackpad](https://wiki.hypr.land/Configuring/Advanced-and-Cool/Gestures/), ya que Hyprland no aceptará dos gestos con los mismos dedos y la misma dirección:
 
 ```lua
 hl.gesture({ fingers = 3, direction = "up", action = "unset" })
@@ -113,7 +113,7 @@ Al instalar, selecciona japonés, coreano, chino (simplificado, Pinyin), Taiwán
 | Taiwán (Zhuyin) | Chewing, en su disposición Zhuyin estándar |
 | Hong Kong (Cangjie) | Cangjie, con formas de caracteres de Hong Kong |
 
-Después de la instalación, añade o quita métodos de entrada en _Configurar > Teclado > Métodos de entrada_. Al igual que _Entradas de teclado_, el selector se abre dentro del menú de Omarchy con tus selecciones actuales marcadas. Haz clic o pulsa `Enter` para activar o desactivar una opción, y cada cambio se aplica de inmediato. Al deseleccionar un método de entrada, se quita del ciclo sin desinstalarlo, y el diseño de teclado sigue disponible.
+Después de la instalación, añade o quita métodos de entrada en _Configurar > Teclado > Métodos de entrada_. Al igual que _Distribuciones_, el selector se abre dentro del menú de Omarchy con tus selecciones actuales marcadas. Haz clic o pulsa `Enter` para activar o desactivar una opción, y cada cambio se aplica de inmediato. Al deseleccionar un método de entrada, se quita del ciclo sin desinstalarlo, y la distribución de teclado sigue disponible.
 
 Seleccionar un idioma de entrada no cambia el idioma del escritorio. Al revés, elegir japonés, coreano o chino en _Configurar > Región > Idioma_ añade su método de entrada cuando aún no tienes ninguno.
 

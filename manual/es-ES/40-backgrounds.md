@@ -6,7 +6,7 @@ Cada tema incluye su propio conjunto de fondos. Pulsa `Super + Ctrl + W` para el
 
 Los fondos adicionales se guardan por tema, así que uno que añadas solo aparece con el tema al que lo añadiste. Para añadir uno:
 
-1. Ve a _Instalar > Estilo > Fondo_ en el menú de Omarchy (`Super + Space`). Eso abre la carpeta donde se guardan los fondos de tu tema actual.
+1. Ve a _Apariencia > Fondo > Instalar_ en el menú de Omarchy (`Super + Space`). Eso abre la carpeta donde se guardan los fondos de tu tema actual.
 2. Pulsa `Super + Shift + F` para abrir otro gestor de archivos, busca tu fondo y cópialo ahí.
 3. Pulsa `Super + Ctrl + W` y ya estará incluido entre las opciones.
 

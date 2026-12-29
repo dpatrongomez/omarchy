@@ -204,6 +204,6 @@ Game Vibes se abre en pantalla completa: `Super + F` lo convierte en una ventana
 | `T` en la lista | Cambiar el tema del lanzador: Cracktro, Synthwave, Arcade o Terminal |
 | `V` en un juego | Abrirlo con el chat del agente al lado y seguir trabajando en él en vivo |
 
-Los juegos que creas con un agente también aparecen aquí: elige _Make something cool > Game_ en el panel de agentes y describe uno, o nombra un juego ya presente en Game Vibes para seguir trabajando en él. El agente lo copia en `~/Games/vibes`, donde es tuyo para cambiarlo, y lo abre cuando termina. Puedes hacer esa copia tú mismo con `omarchy games vibes copy <game>`.
+Los juegos que creas con un agente también aparecen aquí: elige _Vibe Studios > Game_ en el panel de agentes y describe uno, o nombra un juego ya presente en Game Vibes para seguir trabajando en él. El agente lo copia en `~/Games/vibes`, donde es tuyo para cambiarlo, y lo abre cuando termina. Puedes hacer esa copia tú mismo con `omarchy games vibes copy <game>`.
 
 Un juego que alguien más comparte se instala como un tema: elige _Instalar > Juegos > Game Vibes_ y pega su dirección git, o ejecuta `omarchy games vibes install <git-repo-url>`. _Quitar > Juegos_ elimina uno de nuevo, y _Actualizar > Juegos de Game Vibes_ obtiene versiones nuevas. Los juegos usan la copia de three.js que viene con Omarchy, así que funcionan sin conexión.

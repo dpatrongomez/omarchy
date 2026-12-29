@@ -6,7 +6,7 @@ Omarchy usa una sola fuente monoespaciada para todo: la terminal, la barra super
 
 Cámbiala en _Apariencia > Fuente_ en el menú de Omarchy (`Super + Space`).
 
-Instala otras fuentes de programación populares desde _Instalar > Estilo > Fuente_: Cascadia Mono, Meslo LG Mono, Fira Code, Victor Code, Bitstream Vera Mono, Iosevka y Maple Mono CN están a un clic de distancia. Vienen en sus versiones Nerd Font, que añaden los glifos de iconos de los que dependen la barra superior y la terminal. Instalar una también cambia todo el sistema a esa fuente, y puedes volver cuando quieras en _Apariencia > Fuente_.
+Instala otras fuentes de programación populares desde _Apariencia > Fuente > Instalar_: Cascadia Mono, Meslo LG Mono, Fira Code, Victor Code, Bitstream Vera Mono, Iosevka y Maple Mono CN están a un clic de distancia. Vienen en sus versiones Nerd Font, que añaden los glifos de iconos de los que dependen la barra superior y la terminal. Instalar una también cambia todo el sistema a esa fuente, y puedes volver cuando quieras en _Apariencia > Fuente_.
 
 ## Chino, japonés y coreano
 

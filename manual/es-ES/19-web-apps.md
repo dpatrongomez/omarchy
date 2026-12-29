@@ -25,10 +25,7 @@ Dos cosas que debes saber:
 | [ChatGPT](https://chatgpt.com) | `Super + Shift + A` | El chatbot de IA más popular del mundo |
 | [Grok](https://grok.com) | `Super + Shift + Alt + A` | El chatbot de xAI |
 | [WhatsApp](https://www.whatsapp.com/) | `Super + Shift + Alt + G` | Uno de los servicios de mensajería más populares del mundo. Se abre con la extensión WhatsApp Slim de Omarchy, que hace que siga tu tema y contrae la lista de chats cuando la ventana es estrecha |
-| Google Messages | `Super + Shift + Ctrl + G` | |
-| Google Photos | `Super + Shift + P` | |
 | Google Maps | `Super + Shift + S` | |
-| Google Contacts | Menú de Omarchy | |
 | X | `Super + Shift + X` (`Super + Shift + Alt + X` para una publicación nueva) | Donde se dan las noticias de último momento |
 | [YouTube](https://youtube.com/) | `Super + Shift + Y` | La plataforma de vídeo más popular del mundo |
 | [Netflix](https://www.netflix.com/) | Menú de Omarchy | Incluido en instalaciones nuevas |
@@ -37,11 +34,19 @@ Dos cosas que debes saber:
 
 [Spotify](22-commercial-apps-services.md#spotify) también es una aplicación web, con `Super + Shift + M`. La edición para China cambia los servicios que no funcionan en China continental por unos locales; consulta [lanzamiento de aplicaciones](10-hotkeys.md#launching-apps).
 
+## Apps de Google
+
+Las instalaciones nuevas incluyen un lanzador _Google Services_ en el menú de Omarchy. Ábrelo y se sustituye por las apps web de abajo.
+
+Selecciona _Instalar > Servicio > Google_ para añadir Gmail, Calendar, Contacts, Docs, Drive, Meet, Messages, Photos, Sheets y Slides como apps web. Quita el paquete con _Quitar > Servicio > Google_, o quita apps individuales con _Quitar > App web_. _Quitar > Preinstalados_ deja el paquete en su sitio.
+
+Dos de ellas tienen atajos de teclado, que abren el sitio tengas o no instalado el paquete: `Super + Shift + Ctrl + G` para Messages y `Super + Shift + P` para Photos.
+
 ## Aplicaciones de Microsoft
 
 Selecciona _Instalar > Servicio > Microsoft_ para añadir Outlook, Word, Excel, PowerPoint, Teams y OneDrive como aplicaciones web. Cada aplicación tiene su propio lanzador y se abre directamente, usando las URL comerciales de Microsoft 365 y tu perfil de navegador actual. Se abren en las mismas ventanas sin marco que las demás aplicaciones web de Omarchy; no instalan el cliente separado de Teams for Linux.
 
-Elimina el paquete con _Quitar > Servicios > Microsoft_, o elimina aplicaciones individuales con _Quitar > App web_. También puedes instalar solo las aplicaciones que quieras a través de _Instalar > App web_.
+Elimina el paquete con _Quitar > Servicio > Microsoft_, o elimina aplicaciones individuales con _Quitar > App web_. También puedes instalar solo las aplicaciones que quieras a través de _Instalar > App web_.
 
 ### Otras nubes de Microsoft y perfiles de trabajo
 

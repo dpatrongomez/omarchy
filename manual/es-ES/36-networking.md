@@ -80,7 +80,7 @@ Esto fija la banda en lugar de un punto de acceso específico, así que puedes s
 
 ## ¿Cómo de rápida es?
 
-_Activar > Prueba de velocidad > Prueba de velocidad de red_ mide tu velocidad real de subida y bajada con un par de medidores. Desde la terminal es `omarchy network speedtest down` o `up`. Mide contra el propio servicio de Omarchy y cuenta solo sus propias transferencias de prueba, así que otras descargas que se estén ejecutando al mismo tiempo pueden hacer más lento el resultado, pero no se suman a él. (Hay una prueba de velocidad de disco junto a ella en ese menú, por si estás evaluando el otro cuello de botella.)
+_Activar > Prueba de velocidad > Red_ mide tu velocidad real de subida y bajada con un par de medidores. Desde la terminal es `omarchy network speedtest down` o `up`. Mide contra el propio servicio de Omarchy y cuenta solo sus propias transferencias de prueba, así que otras descargas que se estén ejecutando al mismo tiempo pueden hacer más lento el resultado, pero no se suman a él. (Hay una prueba de velocidad de disco junto a ella en ese menú, por si estás evaluando el otro cuello de botella.)
 
 ## Cambiar el nombre de tu ordenador
 
@@ -92,7 +92,7 @@ Un nombre puede usar letras, números y guiones, hasta 63 caracteres, y no puede
 
 El firewall está activado por defecto y bloquea todo el tráfico entrante, con una excepción: el puerto 53317, para que el uso compartido de archivos con LocalSend (consulta [interfaces gráficas](20-guis.md)) funcione desde el primer momento.
 
-SSH, para iniciar sesión en esta máquina de forma remota, está desactivado hasta que lo actives con _Configurar > Seguridad > SSH > Permitir accesos SSH_, lo que inicia el servicio, abre el puerto 22 con límite de velocidad contra la fuerza bruta y autoriza una clave. Docker también está restringido, para que los contenedores no puedan exponerse accidentalmente al mundo. Consulta [seguridad](49-security.md#the-firewall) para conocer la historia completa.
+SSH, para iniciar sesión en esta máquina de forma remota, está desactivado hasta que lo actives con _Configurar > Seguridad > SSH > Permitir accesos_, lo que inicia el servicio, abre el puerto 22 con límite de velocidad contra la fuerza bruta y autoriza una clave. Docker también está restringido, para que los contenedores no puedan exponerse accidentalmente al mundo. Consulta [seguridad](49-security.md#the-firewall) para conocer la historia completa.
 
 ## Tailscale
 
